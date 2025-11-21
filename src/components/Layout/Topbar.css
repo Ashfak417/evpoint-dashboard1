@@ -1,0 +1,105 @@
+/* src/components/layout/Topbar.css */
+
+.topbar {
+  display: flex;
+  justify-content: space-between; /* Pushes title to left, user/icons to right */
+  align-items: center;
+  padding: 1.25rem 2rem; /* Vertical and horizontal padding */
+  background-color: var(--card-background); /* White background */
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05); /* Subtle shadow at the bottom */
+  z-index: 10; /* Ensure it stays above other content */
+  border-bottom: 1px solid var(--border-color); /* Separator line */
+}
+
+.dashboard-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-color-dark);
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem; /* Space between notification, search, user profile */
+}
+
+.notification-icon {
+  font-size: 1.3rem;
+  color: var(--text-color-light);
+  cursor: pointer;
+}
+
+.notification-icon:hover {
+  color: var(--primary-color);
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.user-profile:hover {
+  background-color: #f3f4f6;
+}
+
+.user-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%; /* Make it circular */
+  object-fit: cover; /* Ensure image covers the area */
+  border: 1px solid var(--border-color);
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.user-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-color-dark);
+}
+
+.user-email {
+  font-size: 0.8rem;
+  color: var(--text-color-lighter);
+}
+
+.dropdown-icon {
+  font-size: 1rem;
+  color: var(--text-color-light);
+}
+
+/* Optional: Search Bar Styling (if you decide to implement it) */
+.search-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-bar input {
+  padding: 0.6rem 0.8rem 0.6rem 2.5rem; /* Left padding for icon */
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  width: 200px;
+  transition: border-color 0.2s;
+}
+
+.search-bar input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+.search-icon {
+  position: absolute;
+  left: 1rem;
+  color: var(--text-color-lighter);
+}

@@ -1,0 +1,36 @@
+/* src/App.css */
+
+/* Define CSS Variables for Theming */
+:root {
+  --primary-color: #4f46e5; /* Indigo */
+  --secondary-color: #10b981; /* Green */
+  --text-color-dark: #1f2937; /* Dark Gray */
+  --text-color-light: #4b5563; /* Medium Gray */
+  --text-color-lighter: #6b7280; /* Light Gray */
+  --background-color: #f3f4f6; /* Lightest Gray Background */
+  --card-background: #ffffff;
+  --border-color: #e5e7eb;
+  --sidebar-width: 260px;
+  
+  /* Box Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+}
+
+/* Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color-dark);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}

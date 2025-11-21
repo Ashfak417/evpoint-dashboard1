@@ -1,0 +1,62 @@
+/* src/components/dashboard/StatCard.css */
+.stat-card {
+  background-color: var(--card-background);
+  border-radius: 8px;
+  padding: 1.25rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06); /* Subtle shadow */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 120px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.5rem;
+}
+
+.card-title {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-color-lighter);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.card-icon-container {
+  /* Style for the colored circle behind the icon (if desired) */
+  width: 32px;
+  height: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background-color: #eef2ff; /* Light primary color background */
+}
+
+.card-icon {
+  font-size: 1.2rem;
+  color: var(--primary-color);
+}
+
+.card-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--text-color-dark);
+  margin-bottom: 0.5rem;
+}
+
+.card-change {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.card-change.positive {
+  color: var(--success-color, #10b981); /* Green */
+}
+
+.card-change.negative {
+  color: var(--danger-color, #ef4444); /* Red */
+}

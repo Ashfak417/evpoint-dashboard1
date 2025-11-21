@@ -1,0 +1,70 @@
+/* src/components/layout/DashboardLayout.css */
+
+.dashboard-container {
+  /* This is the root container for the whole application (Sidebar + Main Content) */
+  display: flex;
+  width: 100%;
+  min-height: 100vh; /* Ensure it takes full height of the viewport */
+  background-color: var(--background-color); /* Light gray background */
+}
+
+.main-content-area {
+  /* Container for the Topbar and the main Dashboard Body */
+  flex-grow: 1; /* Allows it to take up all the remaining space next to the Sidebar */
+  display: flex;
+  flex-direction: column; /* Stacks Topbar above Dashboard Body */
+}
+
+.dashboard-body {
+  /* The main area where all the widgets (cards, charts, tables) live */
+  flex-grow: 1; /* Allows this section to fill remaining height below the Topbar */
+  padding: 1.5rem; /* Padding around the entire content area */
+  
+  /* --- CSS GRID SETUP --- */
+  display: grid;
+  /* Defines 4 equal-width columns for layout flexibility */
+  grid-template-columns: repeat(4, 1fr); 
+  /* Sets the gap between grid items */
+  gap: 1.5rem; 
+}
+
+/* --- GRID AREA PLACEMENT --- */
+/* These rules define how many columns each major widget section occupies */
+
+/* The Alert Banner (System Maintenance) spans the entire width */
+.dashboard-body > .alert-banner-grid {
+    grid-column: span 4;
+}
+
+/* The row containing the 4 Stat Cards also spans the entire width */
+.dashboard-body > .stats-grid {
+    grid-column: span 4;
+    /* Uses an inner grid to arrange the 4 stat cards */
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 equal columns for stat cards */
+    gap: 1.5rem;
+}
+
+/* The Station Usage Chart occupies 3 out of the 4 columns */
+.dashboard-body > .chart-grid {
+    grid-column: span 3; 
+}
+
+/* The Recent Bookings Table spans 2 columns (This setup is flexible and can be changed) */
+.dashboard-body > .recent-bookings-grid {
+    grid-column: span 2; 
+}
+
+/* The Quick Actions sidebar occupies 1 column */
+.dashboard-body > .quick-actions-grid {
+    grid-column: span 1; 
+}
+
+/* --- Vertical Spanning/Alignment --- */
+/* To make the Chart and Quick Actions align vertically, we make them span across multiple rows */
+
+/* These two elements will take up the same vertical space */
+.dashboard-body > .chart-grid,
+.dashboard-body > .quick-actions-grid {
+  grid-row: span 2; 
+}
